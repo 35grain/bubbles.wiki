@@ -1,0 +1,1 @@
+**Bubbles.ee** veebilehe eesmärk on koondada enim kasutatud matemaatika valemid ühte kohta ning seeläbi minimeerida valemite otsimiseks kuluvat aega ja närve.
